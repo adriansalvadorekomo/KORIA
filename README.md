@@ -17,6 +17,11 @@
   <sub>👋 Hi, I'm <a href="https://github.com/adriansalvadorekomo"><b>Adrian Salvador Ekomo</b></a> — Computer Engineering student building toward a <b>Junior Data Engineer</b> role. This repo is my proof of work.</sub>
 </p>
 
+
+> **Fork of the team repository** ([adriansalvadorekomo/KORIA](https://github.com/adriansalvadorekomo/KORIA)), built at the H12 INNOVATION 3.0 hackathon.
+>
+> **My contribution — [Gniné Diarra](https://gninediarra.dev):** all the AI work, from training the segmentation models (U-Net, YOLOv8) to the forecasting models (LSTM, Prophet, XGBoost). My teammates built the application in this repository. 🎬 [Demo video](https://youtu.be/AFaM2NbFIWI)
+
 ---
 
 ## Contents
